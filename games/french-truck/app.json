@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "app_id": "french-truck",
+  "display_name": "Ruta de Carga Bolivia",
+  "android_application_id": "com.frenchstore.truck",
+  "version_name": "0.15.0",
+  "version_code": 15,
+  "branding": "FRENCH",
+  "runtime": {
+    "engine": "Godot",
+    "version": "4.7.2",
+    "status": "android-qa"
+  },
+  "catalog": "catalog/vehicles.json",
+  "modes": "modes.json",
+  "save": {
+    "path": "user://french_truck_save.json",
+    "schema_version": 1
+  },
+  "graphics": {
+    "default": "compatibility",
+    "requires_device_measurement": true
+  },
+  "world": {
+    "country": "BO",
+    "geodata_processing": false,
+    "scale": "1:20 corridor distances and national provincial map",
+    "region_switch": "departmental tollgate"
+  },
+  "gameplay_scope": "Transporte boliviano de alimentos, ganado, madera, muebles y vehículos",
+  "prototype_scene": "res://games/french-truck/Prototype.tscn",
+  "apk_name_stem": "ruta-de-carga-bolivia"
+}

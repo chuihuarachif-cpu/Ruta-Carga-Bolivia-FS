@@ -1,0 +1,170 @@
+[
+  {
+    "id": "lacteos",
+    "vehicle": "tk_bolivia_rigido",
+    "cargo": "Karpil y Pilfrut",
+    "body": "cold",
+    "origin": "Planta lechera de Tarija",
+    "destination": "Mercado de San Lorenzo",
+    "pay": 180,
+    "mass": 780,
+    "legs": [
+      "tarija_local"
+    ],
+    "map": [
+      "tarija",
+      "san_lorenzo"
+    ],
+    "site": "lechera",
+    "cargo_key": "lacteos"
+  },
+  {
+    "id": "carnes",
+    "vehicle": "tk_bolivia_rigido",
+    "cargo": "Carne de res, cerdo y pollo",
+    "body": "cold",
+    "origin": "Frigorífico de Tarija",
+    "destination": "Frigorífico de San Lorenzo",
+    "pay": 240,
+    "mass": 1240,
+    "legs": [
+      "tarija_local"
+    ],
+    "map": [
+      "tarija",
+      "san_lorenzo"
+    ],
+    "site": "frigorifico",
+    "cargo_key": "carne"
+  },
+  {
+    "id": "hortalizas",
+    "vehicle": "tk_bolivia_tractor",
+    "cargo": "Frutas y verduras",
+    "body": "box",
+    "origin": "Centro de acopio hortícola de Tarija",
+    "destination": "Mercado de Potosí",
+    "pay": 950,
+    "mass": 8400,
+    "legs": [
+      "tarija_norte",
+      "chuquisaca_norte",
+      "potosi"
+    ],
+    "map": [
+      "tarija",
+      "el_puente",
+      "camargo",
+      "potosi"
+    ],
+    "site": "acopio",
+    "cargo_key": "verduras"
+  },
+  {
+    "id": "ganado",
+    "vehicle": "tk_bolivia_tractor",
+    "cargo": "Ganado bovino",
+    "body": "livestock",
+    "origin": "Estancia ganadera de Tarija",
+    "destination": "Corral de Camargo",
+    "pay": 730,
+    "mass": 6100,
+    "legs": [
+      "tarija_norte",
+      "chuquisaca_sur"
+    ],
+    "map": [
+      "tarija",
+      "el_puente",
+      "camargo"
+    ],
+    "site": "estancia",
+    "cargo_key": "vacas"
+  },
+  {
+    "id": "papas",
+    "vehicle": "tk_bolivia_europeo",
+    "cargo": "Sacos de papa",
+    "body": "box",
+    "origin": "Centro de acopio hortícola de La Paz",
+    "destination": "Mercado de Rurrenabaque",
+    "pay": 1050,
+    "mass": 7200,
+    "legs": [
+      "lapaz_yungas",
+      "beni_rurrenabaque"
+    ],
+    "map": [
+      "la_paz",
+      "coroico",
+      "caranavi",
+      "rurrenabaque"
+    ],
+    "site": "acopio",
+    "cargo_key": "verduras"
+  },
+  {
+    "id": "madera",
+    "vehicle": "tk_bolivia_tractor",
+    "cargo": "Troncos",
+    "body": "logs",
+    "origin": "Campamento forestal de Riberalta",
+    "destination": "Patio maderero de Cobija",
+    "pay": 1180,
+    "mass": 10400,
+    "legs": [
+      "beni_riberalta",
+      "pando_cobija"
+    ],
+    "map": [
+      "riberalta",
+      "el_sena",
+      "cobija"
+    ],
+    "site": "forestal",
+    "cargo_key": "madera"
+  },
+  {
+    "id": "autos",
+    "vehicle": "tk_bolivia_europeo",
+    "cargo": "Autos de concesionario",
+    "body": "cars",
+    "origin": "Zona franca de Oruro",
+    "destination": "Concesionario de Santa Cruz",
+    "pay": 1320,
+    "mass": 3800,
+    "legs": [
+      "oruro_rn4",
+      "cochabamba_rn4",
+      "santacruz_rn4"
+    ],
+    "map": [
+      "oruro",
+      "cochabamba",
+      "villa_tunari",
+      "santa_cruz"
+    ],
+    "site": "zona_franca",
+    "cargo_key": "autos"
+  },
+  {
+    "id": "muebles",
+    "vehicle": "tk_bolivia_europeo",
+    "cargo": "Muebles",
+    "body": "box",
+    "origin": "Mudanza en Potosí",
+    "destination": "Mueblería de Sucre",
+    "pay": 850,
+    "mass": 4100,
+    "legs": [
+      "potosi_rn5",
+      "chuquisaca_sucre"
+    ],
+    "map": [
+      "potosi",
+      "sucre"
+    ],
+    "site": "mudanza",
+    "cargo_key": "muebles"
+  }
+]

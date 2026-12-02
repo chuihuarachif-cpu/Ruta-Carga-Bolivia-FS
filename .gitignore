@@ -1,0 +1,8 @@
+/.godot/
+/build/
+/export_credentials.cfg
+*.apk
+*.aab
+*.jks
+*.keystore
+__pycache__/

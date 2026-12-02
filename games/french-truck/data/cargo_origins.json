@@ -1,0 +1,689 @@
+{
+ "sites": {
+  "forestal": {
+   "label": "Campamento forestal de %s",
+   "visual": "forest"
+  },
+  "ripiera": {
+   "label": "Ripiera del río %r",
+   "visual": "gravel_river"
+  },
+  "cantera": {
+   "label": "Cantera de grava de %s",
+   "visual": "gravel_dry"
+  },
+  "cemento": {
+   "label": "Planta de cemento de %s",
+   "visual": "cement"
+  },
+  "calera": {
+   "label": "Calera de %s",
+   "visual": "kiln"
+  },
+  "estancia": {
+   "label": "Estancia ganadera de %s",
+   "visual": "ranch"
+  },
+  "estancia_alta": {
+   "label": "Estancia altiplánica de %s",
+   "visual": "sheep"
+  },
+  "frigorifico": {
+   "label": "Frigorífico de %s",
+   "visual": "cold"
+  },
+  "matadero": {
+   "label": "Matadero municipal de %s",
+   "visual": "cold"
+  },
+  "silo": {
+   "label": "Silos de trigo de %s",
+   "visual": "silos"
+  },
+  "molino": {
+   "label": "Molino de %s",
+   "visual": "mill"
+  },
+  "lechera": {
+   "label": "Planta lechera de %s",
+   "visual": "dairy"
+  },
+  "acopio_leche": {
+   "label": "Centro de acopio lechero de %s",
+   "visual": "dairy"
+  },
+  "embotelladora": {
+   "label": "Planta embotelladora de %s",
+   "visual": "bottling"
+  },
+  "aceitera": {
+   "label": "Planta de aceite de %s",
+   "visual": "oil"
+  },
+  "ypfb": {
+   "label": "Planta YPFB de %s",
+   "visual": "tanks"
+  },
+  "combustibles": {
+   "label": "Distribuidora de combustibles de %s",
+   "visual": "tanks"
+  },
+  "aduana": {
+   "label": "Aduana de %s",
+   "visual": "aduana"
+  },
+  "zona_franca": {
+   "label": "Zona franca de %s",
+   "visual": "aduana"
+  },
+  "contenedores": {
+   "label": "Patio de contenedores de %s",
+   "visual": "aduana"
+  },
+  "concesionario": {
+   "label": "Concesionario de %s",
+   "visual": "cars"
+  },
+  "patio_vehiculos": {
+   "label": "Patio de vehículos de %s",
+   "visual": "cars"
+  },
+  "maquinaria": {
+   "label": "Distribuidora de maquinaria de %s",
+   "visual": "machinery"
+  },
+  "acopio": {
+   "label": "Centro de acopio hortícola de %s",
+   "visual": "market"
+  },
+  "almacen": {
+   "label": "Almacén mayorista de %s",
+   "visual": "depot"
+  },
+  "deposito": {
+   "label": "Depósito de construcción de %s",
+   "visual": "depot"
+  },
+  "deposito_harina": {
+   "label": "Depósito de harina de %s",
+   "visual": "depot"
+  },
+  "mudanza": {
+   "label": "Mudanza en %s",
+   "visual": "mudanza"
+  }
+ },
+ "rivers": {
+  "tarija": "Guadalquivir",
+  "san_lorenzo": "Guadalquivir",
+  "bermejo": "Bermejo",
+  "cochabamba": "Rocha",
+  "sipe_sipe": "Rocha",
+  "santa_cruz": "Piraí",
+  "cotoca": "Piraí",
+  "villa_tunari": "Espíritu Santo",
+  "caranavi": "Alto Beni",
+  "coroico": "Coroico",
+  "rurrenabaque": "Beni",
+  "san_borja": "Maniquí",
+  "riberalta": "Beni",
+  "cobija": "Acre",
+  "trinidad": "Mamoré",
+  "santa_ana": "Yacuma",
+  "el_sena": "Orthon",
+  "porvenir": "Tahuamanu",
+  "la_paz": "Choqueyapu",
+  "sucre": "Cachimayu",
+  "yamparaez": "Quirpinchas",
+  "camargo": "Pilaya",
+  "san_javier": "Apere",
+  "yacuiba": "Yacuiba",
+  "villamontes": "Pilcomayo",
+  "camiri": "Parapetí",
+  "boyuibe": "Parapetí",
+  "yapacani": "Yapacaní",
+  "montero": "Yapacaní",
+  "guayaramerin": "Mamoré",
+  "tupiza": "Tupiza",
+  "entre_rios": "Pilaya",
+  "villazon": "Villazón",
+  "aiquile": "Aiquile",
+  "totora": "Totora",
+  "yucumo": "Beni",
+  "reyes": "Beni",
+  "santa_rosa": "Yacuma",
+  "san_ignacio_moxos": "Isiboro",
+  "el_alto": "Choqueyapu",
+  "achacachi": "Keka",
+  "copacabana": "Titicaca",
+  "tiquina": "Titicaca",
+  "ivirgarzama": "Ichilo",
+  "san_ramon": "Ichilo",
+  "concepcion": "San Miguelito"
+ },
+ "cargo": {
+  "madera": {
+   "rules": [
+    {
+     "site": "forestal",
+     "places": [
+      "riberalta",
+      "el_sena",
+      "porvenir",
+      "cobija",
+      "rurrenabaque",
+      "san_borja",
+      "san_javier",
+      "villa_tunari",
+      "caranavi",
+      "san_jose",
+      "yucumo",
+      "reyes",
+      "santa_rosa",
+      "guayaramerin",
+      "san_ignacio_moxos",
+      "concepcion",
+      "san_ignacio_velasco",
+      "ivirgarzama",
+      "yapacani"
+     ]
+    }
+   ],
+   "fallback": ""
+  },
+  "acero": {
+   "rules": [
+    {
+     "site": "aduana",
+     "places": [
+      "bermejo",
+      "puerto_suarez",
+      "desaguadero",
+      "tambo_quemado",
+      "cobija",
+      "yacuiba",
+      "villazon",
+      "puerto_quijarro",
+      "guayaramerin",
+      "pisiga"
+     ]
+    },
+    {
+     "site": "maquinaria",
+     "places": [
+      "santa_cruz",
+      "cochabamba",
+      "la_paz",
+      "oruro"
+     ]
+    }
+   ],
+   "fallback": "deposito"
+  },
+  "cemento": {
+   "rules": [
+    {
+     "site": "cemento",
+     "places": [
+      "el_puente",
+      "sucre",
+      "yamparaez",
+      "viacha",
+      "potosi",
+      "caracollo",
+      "cochabamba",
+      "sipe_sipe",
+      "santa_cruz"
+     ]
+    }
+   ],
+   "fallback": ""
+  },
+  "cal": {
+   "rules": [
+    {
+     "site": "calera",
+     "places": [
+      "sucre",
+      "yamparaez",
+      "oruro",
+      "potosi",
+      "yacalla"
+     ]
+    }
+   ],
+   "fallback": ""
+  },
+  "harina": {
+   "rules": [
+    {
+     "site": "molino",
+     "places": [
+      "santa_cruz",
+      "cochabamba",
+      "la_paz",
+      "viacha",
+      "sucre",
+      "tarija",
+      "oruro",
+      "potosi"
+     ]
+    },
+    {
+     "site": "aduana",
+     "places": [
+      "bermejo",
+      "puerto_suarez",
+      "desaguadero",
+      "tambo_quemado",
+      "cobija",
+      "yacuiba",
+      "villazon",
+      "puerto_quijarro",
+      "guayaramerin",
+      "pisiga"
+     ]
+    }
+   ],
+   "fallback": "deposito_harina"
+  },
+  "verduras": {
+   "rules": [],
+   "fallback": "acopio"
+  },
+  "bebidas": {
+   "rules": [
+    {
+     "site": "embotelladora",
+     "places": [
+      "santa_cruz",
+      "cochabamba",
+      "la_paz",
+      "sucre",
+      "tarija",
+      "oruro",
+      "potosi",
+      "trinidad",
+      "cobija"
+     ]
+    }
+   ],
+   "fallback": "almacen"
+  },
+  "carne": {
+   "rules": [
+    {
+     "site": "frigorifico",
+     "places": [
+      "santa_cruz",
+      "cotoca",
+      "trinidad",
+      "santa_ana",
+      "riberalta",
+      "san_borja",
+      "cochabamba",
+      "tarija",
+      "la_paz",
+      "oruro",
+      "sucre",
+      "cobija"
+     ]
+    }
+   ],
+   "fallback": "matadero"
+  },
+  "fruta": {
+   "rules": [],
+   "fallback": "acopio"
+  },
+  "lacteos": {
+   "rules": [
+    {
+     "site": "lechera",
+     "places": [
+      "cochabamba",
+      "santa_cruz",
+      "tarija",
+      "la_paz",
+      "sucre",
+      "oruro",
+      "cotoca",
+      "san_lorenzo"
+     ]
+    }
+   ],
+   "fallback": "acopio_leche"
+  },
+  "diesel": {
+   "rules": [
+    {
+     "site": "ypfb",
+     "places": [
+      "santa_cruz",
+      "cochabamba",
+      "la_paz",
+      "oruro",
+      "tarija",
+      "sucre",
+      "potosi",
+      "cobija",
+      "trinidad",
+      "bermejo",
+      "yacuiba",
+      "villamontes",
+      "camiri",
+      "montero"
+     ]
+    },
+    {
+     "site": "aduana",
+     "places": [
+      "puerto_suarez",
+      "desaguadero",
+      "tambo_quemado",
+      "yacuiba",
+      "villazon",
+      "puerto_quijarro",
+      "guayaramerin",
+      "pisiga"
+     ]
+    }
+   ],
+   "fallback": "combustibles"
+  },
+  "aceite": {
+   "rules": [
+    {
+     "site": "aceitera",
+     "places": [
+      "santa_cruz",
+      "cotoca",
+      "san_jose"
+     ]
+    }
+   ],
+   "fallback": "almacen"
+  },
+  "autos": {
+   "rules": [
+    {
+     "site": "aduana",
+     "places": [
+      "bermejo",
+      "puerto_suarez",
+      "desaguadero",
+      "tambo_quemado",
+      "cobija",
+      "yacuiba",
+      "villazon",
+      "puerto_quijarro",
+      "guayaramerin",
+      "pisiga"
+     ]
+    },
+    {
+     "site": "zona_franca",
+     "places": [
+      "oruro",
+      "santa_cruz",
+      "cochabamba"
+     ]
+    },
+    {
+     "site": "concesionario",
+     "places": [
+      "santa_cruz",
+      "cochabamba",
+      "la_paz",
+      "sucre",
+      "tarija",
+      "oruro",
+      "potosi",
+      "trinidad"
+     ]
+    }
+   ],
+   "fallback": "patio_vehiculos"
+  },
+  "contenedor": {
+   "rules": [
+    {
+     "site": "aduana",
+     "places": [
+      "bermejo",
+      "puerto_suarez",
+      "desaguadero",
+      "tambo_quemado",
+      "cobija",
+      "yacuiba",
+      "villazon",
+      "puerto_quijarro",
+      "guayaramerin",
+      "pisiga"
+     ]
+    },
+    {
+     "site": "zona_franca",
+     "places": [
+      "oruro",
+      "santa_cruz",
+      "cochabamba"
+     ]
+    }
+   ],
+   "fallback": "contenedores"
+  },
+  "excavadora": {
+   "rules": [
+    {
+     "site": "aduana",
+     "places": [
+      "bermejo",
+      "puerto_suarez",
+      "desaguadero",
+      "tambo_quemado",
+      "cobija",
+      "yacuiba",
+      "villazon",
+      "puerto_quijarro",
+      "guayaramerin",
+      "pisiga"
+     ]
+    }
+   ],
+   "fallback": "maquinaria"
+  },
+  "maquinaria": {
+   "rules": [],
+   "fallback": "maquinaria"
+  },
+  "arena": {
+   "rules": [
+    {
+     "site": "ripiera",
+     "places": [
+      "tarija",
+      "san_lorenzo",
+      "bermejo",
+      "cochabamba",
+      "sipe_sipe",
+      "santa_cruz",
+      "cotoca",
+      "villa_tunari",
+      "caranavi",
+      "coroico",
+      "rurrenabaque",
+      "san_borja",
+      "riberalta",
+      "cobija",
+      "trinidad",
+      "santa_ana",
+      "el_sena",
+      "porvenir",
+      "la_paz",
+      "sucre",
+      "yamparaez",
+      "camargo",
+      "san_javier"
+     ]
+    }
+   ],
+   "fallback": "cantera"
+  },
+  "trigo": {
+   "rules": [
+    {
+     "site": "silo",
+     "places": [
+      "santa_cruz",
+      "cotoca",
+      "san_jose",
+      "cochabamba",
+      "sipe_sipe",
+      "tarija",
+      "yamparaez",
+      "sucre",
+      "montero",
+      "aiquile"
+     ]
+    }
+   ],
+   "fallback": ""
+  },
+  "ovejas": {
+   "rules": [
+    {
+     "site": "estancia_alta",
+     "places": [
+      "oruro",
+      "caracollo",
+      "tambo_quemado",
+      "desaguadero",
+      "uyuni",
+      "potosi",
+      "yacalla",
+      "viacha",
+      "la_paz",
+      "camargo",
+      "el_puente",
+      "tarija",
+      "san_lorenzo",
+      "sucre",
+      "yamparaez",
+      "sipe_sipe"
+     ]
+    }
+   ],
+   "fallback": ""
+  },
+  "muebles": {
+   "rules": [
+    {
+     "site": "mudanza",
+     "places": [
+      "santa_cruz",
+      "cochabamba",
+      "la_paz",
+      "sucre",
+      "tarija",
+      "oruro",
+      "potosi",
+      "trinidad",
+      "cobija"
+     ]
+    }
+   ],
+   "fallback": ""
+  },
+  "gasolina": {
+   "rules": [
+    {
+     "site": "ypfb",
+     "places": [
+      "santa_cruz",
+      "cochabamba",
+      "la_paz",
+      "oruro",
+      "tarija",
+      "sucre",
+      "potosi",
+      "cobija",
+      "trinidad",
+      "bermejo",
+      "yacuiba",
+      "villamontes",
+      "camiri",
+      "montero"
+     ]
+    },
+    {
+     "site": "aduana",
+     "places": [
+      "puerto_suarez",
+      "desaguadero",
+      "tambo_quemado",
+      "yacuiba",
+      "villazon",
+      "puerto_quijarro",
+      "guayaramerin",
+      "pisiga"
+     ]
+    }
+   ],
+   "fallback": "combustibles"
+  },
+  "grava": {
+   "rules": [
+    {
+     "site": "ripiera",
+     "places": [
+      "tarija",
+      "san_lorenzo",
+      "bermejo",
+      "cochabamba",
+      "sipe_sipe",
+      "santa_cruz",
+      "cotoca",
+      "villa_tunari",
+      "caranavi",
+      "coroico",
+      "rurrenabaque",
+      "san_borja",
+      "riberalta",
+      "cobija",
+      "trinidad",
+      "santa_ana",
+      "el_sena",
+      "porvenir",
+      "la_paz",
+      "sucre",
+      "yamparaez",
+      "camargo",
+      "san_javier"
+     ]
+    }
+   ],
+   "fallback": "cantera"
+  },
+  "vacas": {
+   "rules": [
+    {
+     "site": "estancia",
+     "places": "*",
+     "except": [
+      "oruro",
+      "caracollo",
+      "tambo_quemado",
+      "desaguadero",
+      "uyuni",
+      "potosi",
+      "yacalla",
+      "viacha",
+      "la_paz"
+     ]
+    }
+   ],
+   "fallback": ""
+  }
+ }
+}

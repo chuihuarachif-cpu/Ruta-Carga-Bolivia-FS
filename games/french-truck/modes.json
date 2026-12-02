@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "app_id": "french-truck",
+  "modes": [
+    {"id": "contracts", "name": "Encargos de transporte", "enabled": true, "order": 1}
+  ]
+}

@@ -1,0 +1,72 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="Ruta de Carga Bolivia"
+config/description="Transporte de carga por carretera en Bolivia."
+run/main_scene="res://games/french-truck/Prototype.tscn"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="french-truck"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+boot_splash/bg_color=Color(0.02, 0.03, 0.06, 1)
+boot_splash/show_image=false
+config/icon="res://assets/icon.png"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="viewport"
+window/stretch/aspect="expand"
+window/handheld/orientation=0
+
+[gui]
+
+theme/custom_font="res://assets/fonts/Rajdhani-SemiBold.woff2"
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+pointing/emulate_mouse_from_touch=true
+
+[physics]
+
+common/physics_ticks_per_second=60
+common/physics_interpolation=true
+3d/physics_engine="DEFAULT"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+anti_aliasing/quality/msaa_3d=2
+lights_and_shadows/directional_shadow/size=4096
+lights_and_shadows/directional_shadow/size.mobile=2048
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=2
+environment/defaults/default_clear_color=Color(0.02, 0.03, 0.06, 1)
+
+[shader_globals]
+
+snow={
+"type": "float",
+"value": 0.0
+}
+lightning={
+"type": "float",
+"value": 0.0
+}
+
+game_time={
+"type": "float",
+"value": 0.0
+}
+night={
+"type": "float",
+"value": 0.0
+}
+wet={
+"type": "float",
+"value": 0.0
+}

@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://packages/apex-core/app_host.gd" id="1_host"]
+[ext_resource type="PackedScene" path="res://games/french-truck/RutaDeCarga.tscn" id="2_game"]
+
+[node name="FrenchTruck" type="Node3D"]
+script = ExtResource("1_host")
+profile_path = "res://games/french-truck/app.json"
+gameplay_scene = ExtResource("2_game")

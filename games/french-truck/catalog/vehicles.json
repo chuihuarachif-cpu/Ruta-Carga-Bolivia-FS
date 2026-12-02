@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "app_id": "french-truck",
+  "vehicles": [
+    {
+      "id": "tk_bolivia_rigido",
+      "name": "Reparto 6×2",
+      "body": "Caja refrigerada · cabina corta",
+      "kind": "rigid",
+      "wheelbase": 4.65,
+      "mass": 4900,
+      "power": 168000,
+      "cda": 5.4,
+      "top_kmh": 82,
+      "radius": 0.55,
+      "style": "rigid",
+      "short": "Reparto 6×2",
+      "fuel": 135,
+      "cab_eye": [
+        2.39,
+        -2.38
+      ]
+    },
+    {
+      "id": "tk_bolivia_tractor",
+      "name": "Tractocamión 6×4",
+      "body": "Tractora de capó · dormitorio",
+      "kind": "articulated",
+      "wheelbase": 4.3,
+      "mass": 8050,
+      "power": 310000,
+      "cda": 6.5,
+      "top_kmh": 88,
+      "radius": 0.52,
+      "style": "sleeper",
+      "short": "Ruta 6×4",
+      "fuel": 425,
+      "front_axle": 4.8,
+      "roof_camera": [
+        3.2,
+        4.34
+      ],
+      "model": "res://games/french-truck/vehicles/american/americano_01_frontera.glb",
+      "cab_eye": [
+        2.54,
+        -3.14
+      ]
+    },
+    {
+      "id": "tk_bolivia_europeo",
+      "name": "Europeo 4×2",
+      "short": "Euro 4×2",
+      "body": "Tractora chata · cabina corta",
+      "kind": "articulated",
+      "style": "euro",
+      "wheelbase": 3.7,
+      "mass": 7100,
+      "power": 276000,
+      "cda": 5.15,
+      "top_kmh": 85,
+      "radius": 0.52,
+      "fuel": 365,
+      "front_axle": 3.25,
+      "rear_axle": 0.45,
+      "roof_camera": [
+        3.65,
+        4.55
+      ],
+      "default_sleeper": false,
+      "model": "res://games/french-truck/vehicles/european/europeo_bolivia.glb",
+      "cab_eye": [
+        2.71,
+        -3.25
+      ]
+    },
+    {
+      "id": "tk_americano_clasico",
+      "name": "Clásico 6×4",
+      "body": "Capó largo · techo plano y cromo",
+      "kind": "articulated",
+      "wheelbase": 5.25,
+      "mass": 8050,
+      "power": 310000,
+      "cda": 6.5,
+      "top_kmh": 88,
+      "radius": 0.52,
+      "style": "sleeper",
+      "short": "Clásico 6×4",
+      "fuel": 425,
+      "contracts_for": "tk_bolivia_tractor",
+      "front_axle": 5.25,
+      "roof_camera": [
+        3.15,
+        4.29
+      ],
+      "model": "res://games/french-truck/vehicles/american/americano_02_clasico.glb",
+      "cab_eye": [
+        2.58,
+        -3.12
+      ]
+    },
+    {
+      "id": "tk_americano_aero",
+      "name": "Aero Flota 6×4",
+      "body": "Techo aerodinámico · faldones completos",
+      "kind": "articulated",
+      "wheelbase": 4.65,
+      "mass": 8050,
+      "power": 310000,
+      "cda": 6.5,
+      "top_kmh": 88,
+      "radius": 0.52,
+      "style": "sleeper",
+      "short": "Aero Flota 6×4",
+      "fuel": 425,
+      "contracts_for": "tk_bolivia_tractor",
+      "front_axle": 4.65,
+      "roof_camera": [
+        3.2,
+        4.33
+      ],
+      "model": "res://games/french-truck/vehicles/american/americano_03_aero.glb",
+      "cab_eye": [
+        2.72,
+        -3.16
+      ]
+    },
+    {
+      "id": "tk_americano_ruta",
+      "name": "Ruta Larga 6×4",
+      "body": "Techo alto · escapes verticales y faros dobles",
+      "kind": "articulated",
+      "wheelbase": 4.65,
+      "mass": 8050,
+      "power": 310000,
+      "cda": 6.5,
+      "top_kmh": 88,
+      "radius": 0.52,
+      "style": "sleeper",
+      "short": "Ruta Larga 6×4",
+      "fuel": 425,
+      "contracts_for": "tk_bolivia_tractor",
+      "front_axle": 4.65,
+      "roof_camera": [
+        3.23,
+        4.35
+      ],
+      "model": "res://games/french-truck/vehicles/american/americano_04_ruta.glb",
+      "cab_eye": [
+        2.84,
+        -3.12
+      ]
+    },
+    {
+      "id": "tk_americano_retro",
+      "name": "Retro Streamliner 6×4",
+      "body": "Parrilla trapezoidal · aletas pontón",
+      "kind": "articulated",
+      "wheelbase": 4.95,
+      "mass": 8050,
+      "power": 310000,
+      "cda": 6.5,
+      "top_kmh": 88,
+      "radius": 0.52,
+      "style": "sleeper",
+      "short": "Retro Streamliner 6×4",
+      "fuel": 425,
+      "contracts_for": "tk_bolivia_tractor",
+      "front_axle": 4.95,
+      "roof_camera": [
+        3.24,
+        4.34
+      ],
+      "model": "res://games/french-truck/vehicles/american/americano_05_retro.glb",
+      "cab_eye": [
+        2.52,
+        -3.14
+      ]
+    },
+    {
+      "id": "tk_europeo_boreal",
+      "name": "Boreal Aero-780",
+      "short": "Boreal Aero-780",
+      "body": "Techo en cuña · parrilla de doble nivel",
+      "kind": "articulated",
+      "style": "euro",
+      "wheelbase": 3.75,
+      "mass": 7100,
+      "power": 276000,
+      "cda": 5.15,
+      "top_kmh": 85,
+      "radius": 0.52,
+      "fuel": 365,
+      "contracts_for": "tk_bolivia_europeo",
+      "front_axle": 3.25,
+      "rear_axle": 0.5,
+      "roof_camera": [
+        3.65,
+        4.52
+      ],
+      "model": "res://games/french-truck/vehicles/european/europeo_boreal.glb",
+      "cab_eye": [
+        2.71,
+        -3.18
+      ]
+    },
+    {
+      "id": "tk_europeo_valen",
+      "name": "Valen Stratos-530",
+      "short": "Valen Stratos-530",
+      "body": "Techo alto · cámaras en lugar de espejos",
+      "kind": "articulated",
+      "style": "euro",
+      "wheelbase": 3.75,
+      "mass": 7100,
+      "power": 276000,
+      "cda": 5.15,
+      "top_kmh": 85,
+      "radius": 0.52,
+      "fuel": 365,
+      "contracts_for": "tk_bolivia_europeo",
+      "front_axle": 3.25,
+      "rear_axle": 0.5,
+      "roof_camera": [
+        3.65,
+        4.54
+      ],
+      "model": "res://games/french-truck/vehicles/european/europeo_valen.glb",
+      "cab_eye": [
+        2.71,
+        -3.24
+      ]
+    },
+    {
+      "id": "tk_europeo_kronos",
+      "name": "Kronos Apex-540",
+      "short": "Kronos Apex-540",
+      "body": "Cúpula alta · parrilla de lamas dobles",
+      "kind": "articulated",
+      "style": "euro",
+      "wheelbase": 3.75,
+      "mass": 7100,
+      "power": 276000,
+      "cda": 5.15,
+      "top_kmh": 85,
+      "radius": 0.52,
+      "fuel": 365,
+      "contracts_for": "tk_bolivia_europeo",
+      "front_axle": 3.25,
+      "rear_axle": 0.5,
+      "roof_camera": [
+        3.65,
+        4.57
+      ],
+      "model": "res://games/french-truck/vehicles/european/europeo_kronos.glb",
+      "cab_eye": [
+        2.71,
+        -3.28
+      ]
+    },
+    {
+      "id": "tk_europeo_aether",
+      "name": "Aether Nova-530",
+      "short": "Aether Nova-530",
+      "body": "Cabina aero · parabrisas panorámico",
+      "kind": "articulated",
+      "style": "euro",
+      "wheelbase": 3.9,
+      "mass": 7100,
+      "power": 276000,
+      "cda": 5.15,
+      "top_kmh": 85,
+      "radius": 0.52,
+      "fuel": 365,
+      "contracts_for": "tk_bolivia_europeo",
+      "front_axle": 3.35,
+      "rear_axle": 0.55,
+      "roof_camera": [
+        3.65,
+        4.61
+      ],
+      "model": "res://games/french-truck/vehicles/european/europeo_aether.glb",
+      "cab_eye": [
+        2.86,
+        -3.43
+      ]
+    }
+  ]
+}
