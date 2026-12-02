@@ -8,4 +8,7 @@ Abre `project.godot` en Godot 4.7.2 y pulsa **F5**. El proyecto usa el renderiza
 - [English README](README.en.md)
 - [Instalación y pruebas](docs/INSTALACION.md)
 - [Procedencia y licencias de recursos](docs/PROCEDENCIA.md)
-- [Propuesta de licencia abierta](docs/PROPUESTA-LICENCIA.md)
+- [Licencia MIT del código propio](LICENSE)
+- [Alcance de la licencia y excepciones](docs/PROPUESTA-LICENCIA.md)
+
+El código propio publicado, incluidos shaders, scripts de generación, escenas propias, pruebas y documentación técnica, se ofrece bajo MIT. Los recursos artísticos, audio, marcas y datos no quedan cubiertos por esta licencia; consulta la procedencia y los términos de terceros. La licencia CC BY 4.0 para recursos originales sigue pendiente de aprobación. Los recursos Higgsfield/Tripo permanecen excluidos.

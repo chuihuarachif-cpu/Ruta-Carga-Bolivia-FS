@@ -19,3 +19,7 @@ Los camiones de ambientación en paradores y patios usan las carrocerías origin
 El APK de origen exportó recursos del monorepo, incluidos archivos de Racing y Flight, y contiene los modelos Higgsfield/Tripo. Se excluye ese binario. El preset Android de este repositorio exporta el proyecto independiente.
 
 El APK de esta versión incluye el runtime oficial de Godot 4.7.2. Consulta [la licencia MIT de Godot](licenses/Godot-MIT.txt) y [los avisos de sus componentes](licenses/Godot-COPYRIGHT.txt).
+
+## Licencia del código propio
+
+El titular aprobó la licencia [MIT](../LICENSE) para el código propio de este repositorio. No se sustituyen las licencias ni atribuciones de terceros. Los recursos artísticos originales, audio, marcas y datos quedan fuera de esta concesión; la licencia CC BY 4.0 para recursos originales continúa como propuesta pendiente. Véase [alcance](PROPUESTA-LICENCIA.md).

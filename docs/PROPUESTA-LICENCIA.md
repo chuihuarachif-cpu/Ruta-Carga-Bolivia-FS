@@ -1,9 +1,17 @@
-# Propuesta de licencia abierta
+# Licencias: alcance y materiales separados
 
-**Pendiente de aprobación del titular.** Este documento presenta una propuesta. La publicación del repositorio no concede por sí sola una licencia abierta para los materiales propios.
+## Código propio: MIT (aprobada)
 
-- **MIT** para el código propio, incluidos los shaders, las pruebas y los generadores. Permite reutilización y modificación con conservación del aviso de copyright y del texto de la licencia.
-- **CC BY 4.0** para modelos, imágenes y audio originales cuyo titular apruebe esa licencia. Exige atribución e identificación de cambios.
-- Los datos y materiales de terceros conservan sus términos y avisos, descritos en [Procedencia](PROCEDENCIA.md).
+Desde el 1 de diciembre de 2026, el titular concede la licencia [MIT](../LICENSE) al código propio publicado en este repositorio, incluido el código fuente, shaders, scripts de generación, escenas propias, pruebas, configuración técnica y documentación asociada. La licencia se aplica también al código propio de la versión 0.15.0 publicado aquí. Se conservan los avisos y términos de componentes de terceros.
 
-Tras la aprobación, el titular podrá incorporar los textos legales y delimitar su alcance por directorio. La marca y los materiales con condiciones separadas requieren autorización propia.
+## Recursos y excepciones
+
+- Modelos, imágenes, texturas, audio y otros recursos artísticos propios: CC BY 4.0 sigue siendo una propuesta pendiente de aprobación específica; la licencia MIT del código no concede derechos adicionales sobre estos recursos.
+- Datos geográficos, fuentes, componentes de Godot y otros materiales de terceros: mantienen sus respectivas licencias y atribuciones; véase [Procedencia](PROCEDENCIA.md).
+- La marca French Store y otros signos distintivos quedan reservados.
+- Los modelos y texturas Higgsfield/Tripo siguen excluidos del repositorio público.
+- Esta concesión no abarca los demás proyectos ni repositorios privados del titular.
+
+## English summary
+
+The original published software source, shaders, generator scripts, original scenes, tests, technical configuration and associated documentation are MIT-licensed, including the original code published here for version 0.15.0. Original art and audio are excluded from this grant; CC BY 4.0 for those assets remains a proposal pending separate approval. Third-party material retains its own terms and attribution. Trademarks are reserved, Higgsfield/Tripo assets remain excluded, and other private projects are not covered.
